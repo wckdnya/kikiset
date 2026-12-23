@@ -1,0 +1,32 @@
+
+*{box-sizing:border-box}body{background:#19162b;color:#ffe9cf;font:15px system-ui;margin:0}main{max-width:1204px;margin:auto;padding:clamp(14px,4vw,44px) 16px 42px}header,section{display:flex;align-items:center;justify-content:space-between;gap:12px}h1{font:900 clamp(26px,6vw,44px) monospace;letter-spacing:-2px;margin:0}h1 span{color:#ff8a92}small,output{font:700 13px monospace;color:#ffd6a7}kikiset-pet{margin:20px 0 15px;box-shadow:0 0 0 3px #62517d,0 6px #0e0c1b}p{color:#ccc2df;line-height:1.6;margin:0}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px;margin-top:20px}button{background:#302943;border:1px solid #544668;border-radius:5px;color:#ffe8d0;padding:11px;font:600 14px monospace;cursor:pointer;box-shadow:0 3px #100e20}button:hover,button[aria-pressed=true]{background:#ffc288;color:#261b35}output{white-space:nowrap}@media(max-width:480px){p{font-size:13px}nav{grid-template-columns:repeat(3,1fr)}button{padding:10px 4px}}#modes{display:flex;gap:6px;margin-top:14px}#modes button{flex:1}body.sunrise{background:#fff2de;color:#332c46}body.sunrise :is(small,output,p){color:#604360}body.sunrise h1 span{color:#be3c60}body.sunrise button:not([aria-pressed=true]){background:#fffcf0;color:#403052}body.midnight{background:#12112a}body.midnight button[aria-pressed=true]{background:#bdb6ff}body.sunset{background:#291d34;color:#ffe4c0}body.sunset button{background:#43304c;border-color:#745164}body.sunset button:hover,body.sunset button[aria-pressed=true]{background:#ffad79;color:#321c34}body.sunset small,body.sunset output{color:#ffb785}output{font-size:14px}header{align-items:flex-end}main{padding-top:24px}nav{grid-template-columns:repeat(10,1fr);gap:8px}nav button{min-width:0;padding-inline:0} @media(max-width:920px){nav{grid-template-columns:repeat(5,1fr)}}@media(max-width:480px){main{padding:14px 8px 24px}nav{grid-template-columns:repeat(4,1fr)}header{padding:0 5px}}body{text-transform:lowercase}
+body{--fg:#ffebd3;--accent:#ffb477;--line:#73506e;--surface:#46304e;--shadow:#170f23}
+body.sunrise{--fg:#492c46;--accent:#f89864;--line:#b97774;--surface:#ffe1bc;--shadow:#873b54}
+body.midnight{--fg:#ede6ff;--accent:#b7adff;--line:#565482;--surface:#302d54;--shadow:#090822}
+main button{min-height:44px;transition:transform .1s,background-color .14s}
+main button:focus-visible{outline:3px solid #ff7295;outline-offset:3px}
+#design[data-look] main button{color:var(--fg);background:var(--surface);border:0;box-shadow:none}
+#design[data-look] main button:is(:hover,[aria-pressed=true]){background:var(--accent);color:#261631}
+#design[data-look=a] main button{border-radius:0;box-shadow:inset 0 3px #ffffff29,inset 0 -5px #190c2861;clip-path:polygon(0 5px,5px 5px,5px 0,calc(100% - 5px) 0,calc(100% - 5px) 5px,100% 5px,100% calc(100% - 5px),calc(100% - 5px) calc(100% - 5px),calc(100% - 5px) 100%,5px 100%,5px calc(100% - 5px),0 calc(100% - 5px));filter:brightness(1.12)}
+#design[data-look=a] main button[aria-pressed=true]{filter:none}
+#design[data-look=a] main button:active{transform:translateY(3px)}
+#design[data-look=a] main button[aria-pressed=true]::before{content:'▸';margin-right:3px}
+#design[data-look=a] main button:focus-visible{background:var(--accent);color:#291d34}
+footer,.status{display:flex;align-items:center}
+.status{gap:14px;align-self:center}
+footer{justify-content:center;gap:clamp(10px,3vw,28px);font:12px/1.5 monospace;margin-top:28px;color:var(--fg)}
+footer>span{opacity:.76}
+footer a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:5px;min-height:40px}
+footer a span{font:16px system-ui;transition:transform .15s}
+footer a:hover span{transform:translate(2px,-2px)}
+footer a:hover{text-decoration:underline;text-underline-offset:4px}
+svg{width:15px;height:15px;fill:currentColor}
+#design[data-look] main #audio{display:grid;place-items:center;background:transparent;color:var(--fg);width:40px;min-height:40px;padding:0;clip-path:none;filter:none;box-shadow:none}
+#design[data-look] main #audio::before{content:none}
+#audio svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#audio[aria-pressed=true] .off,#audio[aria-pressed=false] .on{display:none}
+#design[data-look] main #audio:focus-visible{outline:2px solid currentColor}
+@media(max-width:480px){#design[data-look] nav button{font-size:12px}footer{font-size:11px;gap:10px}footer a{gap:3px}footer svg{width:13px;height:13px}.status{gap:6px}}
+@media(max-width:359px){#design[data-look] nav{grid-template-columns:repeat(3,1fr)}footer{flex-wrap:wrap;gap:6px}}
+@media(prefers-reduced-motion:reduce){button,footer a span{transition:none!important}}
+footer a span{display:flex}footer a .arrow{width:11px;height:11px}
