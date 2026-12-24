@@ -1,0 +1,49 @@
+{
+  "themes": [
+    "sunrise",
+    "sunset",
+    "midnight"
+  ],
+  "size": [
+    448,
+    180
+  ],
+  "viewport": [
+    320,
+    180
+  ],
+  "ground": 149,
+  "pan": [
+    2,
+    6,
+    9,
+    14,
+    18,
+    22,
+    27,
+    40,
+    50
+  ],
+  "rate": [
+    0,
+    0.035,
+    0.07,
+    0.13,
+    0.22,
+    0.35,
+    1,
+    1.13,
+    1.32
+  ],
+  "keys": [
+    "sky",
+    "wisps",
+    "clouds",
+    "hills",
+    "water",
+    "shore",
+    "path",
+    "flowers",
+    "leaves"
+  ]
+}
